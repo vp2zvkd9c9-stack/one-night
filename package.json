@@ -1,0 +1,10 @@
+{
+  "name": "onenight-werewolf-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "한밤의 늑대인간 온라인 (기본판)",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "socket.io": "4.8.1" }
+}
